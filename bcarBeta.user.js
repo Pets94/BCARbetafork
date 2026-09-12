@@ -16,6 +16,6 @@
 (function() {
     'use strict';
     var script = document.createElement("script");
-    script.src = "https://Pets94.github.io/BCARbetafork/bcarBeta.user.js";
+    script.src = "https://Pets94.github.io/BCARbetafork/bcarBeta.Script.js";
     document.head.appendChild(script);
 })();
