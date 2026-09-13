@@ -49,7 +49,7 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
     await waitFor(() => ServerIsConnected && ServerSocket);
     //end of do not touch
     const bcarSettingsKey = () => `bcarSettings.${Player?.AccountName}`;
-    const subcommands = ["animationbuttons", "animal", "animalhelp", "arousal", "arousalhelp", "changelog", "cat", "delete1", "delete2", "delete3", "dog", "ear1", "ear2", "eardelete", "eardelay", "earhelp", "earwiggle", "earwigglecount", "emotehelp", "emoteear", "emotetail", "expressionhelp", "expression", "fox", "female", "fly", "help", "human", "land", "load1", "load2", "load3", "lowerleft", "lowerright", "male", "misc", "mouse", "other", "profile1", "profile2", "profile3", "profilehelp", "reset", "save1", "save2", "save3", "settings", "status", "tail1", "tail2", "tailhelp", "taildelay", "taildelete", "tailwag", "tailwagcount", "timerhelp", "timer", "upperleft", "versions", "wing1", "wing2", "wingdelay", "wingdelete", "wingflapcount", "winghelp", "wingflap"];
+    const subcommands = ["animationbuttons", "animal", "animalhelp", "arousal", "arousalhelp", "changelog", "cat", "delete1", "delete2", "delete3", "delete4", "delete5", "delete6", "delete7", "delete8", "delete9", "dog", "ear1", "ear2", "eardelete", "eardelay", "earhelp", "earwiggle", "earwigglecount", "emotehelp", "emoteear", "emotetail", "expressionhelp", "expression", "fox", "female", "fly", "help", "human", "land", "load1", "load2", "load3", "lowerleft", "lowerright", "male", "misc", "mouse", "other", "profile1", "profile2", "profile3", "profile4", "profile5", "profile6", "profile7", "profile8", "profile9", "profilehelp", "reset", "save1", "save2", "save3", "settings", "status", "tail1", "tail2", "tailhelp", "taildelay", "taildelete", "tailwag", "tailwagcount", "timerhelp", "timer", "upperleft", "versions", "wing1", "wing2", "wingdelay", "wingdelete", "wingflapcount", "winghelp", "wingflap"];
     const w = window;
     const BCAR_CHANGELOG =
           "BCAR+ v" + BCAR_Version + BCAR_Version_FIX +
@@ -1610,6 +1610,276 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
                     "wingsDescription1": "None", //Output for the status page
                     "wingsDescription2": "None",
                 },
+			},
+            profile4Saved: false,
+            profile4: {
+                earWigglingEnable: false,
+                earWigglingStatus: "Disabled", //Output for the status page
+                earsDefault: {
+                    "ears1": undefined, // change based on ear type
+                    "ears2": undefined,
+                    "earsColor1": ["#FF0000", "#EEE"], // change color based on your own preference
+                    "earsColor2": ["#9A0000", "#505050"],
+                    "earsCount": 12, // no. of ear wiggles
+                    "earsDelay": 175, // delay in ms
+                    "earsDescription1": "None",
+                    "earsDescription2": "None", //Output for the status page
+                    "earsProperty1": {},
+                    "earsProperty2": {},
+                },
+                tailWaggingEnable: false,
+                tailWaggingStatus: "Disabled", //Output for the status page
+                tailsDefault: {
+                    "tails1": undefined, // change based on tail type
+                    "tails2": undefined,
+                    "tailsColor1": "#440606", // change color based on your own preference
+                    "tailsColor2": "#440606",
+                    "tailsCount": 6, // no. of tail wags
+                    "tailsDelay": 800, // delay in ms
+                    "tailsDescription1": "None", //Output for the status page
+                    "tailsDescription2": "None",
+                    "tailsProperty1": {},
+                    "tailsProperty2": {},
+                },
+                wingFlappingEnable: false,
+                wingFlappingStatus: "Disabled", //Output for the status page
+                wingsDefault: {
+                    "wings1": undefined, // change based on wing type
+                    "wings2": undefined,
+                    "wingsColor1": "Default", // change color based on your own preference
+                    "wingsColor2": "Default",
+                    "wingsCount": 6, // no. of wing flaps
+                    "wingsDelay": 500, // delay in ms
+                    "wingsState1": "Default", // change state of wings
+                    "wingsState2": "Default",
+                    "wingsDescription1": "None", //Output for the status page
+                    "wingsDescription2": "None",
+                },
+            },
+            profile5Saved: false,
+            profile5: {
+                earWigglingEnable: false,
+                earWigglingStatus: "Disabled", //Output for the status page
+                earsDefault: {
+                    "ears1": undefined, // change based on ear type
+                    "ears2": undefined,
+                    "earsColor1": ["#FF0000", "#EEE"], // change color based on your own preference
+                    "earsColor2": ["#9A0000", "#505050"],
+                    "earsCount": 12, // no. of ear wiggles
+                    "earsDelay": 175, // delay in ms
+                    "earsDescription1": "None",
+                    "earsDescription2": "None", //Output for the status page
+                    "earsProperty1": {},
+                    "earsProperty2": {},
+                },
+                tailWaggingEnable: false,
+                tailWaggingStatus: "Disabled", //Output for the status page
+                tailsDefault: {
+                    "tails1": undefined, // change based on tail type
+                    "tails2": undefined,
+                    "tailsColor1": "#440606", // change color based on your own preference
+                    "tailsColor2": "#440606",
+                    "tailsCount": 6, // no. of tail wags
+                    "tailsDelay": 800, // delay in ms
+                    "tailsDescription1": "None", //Output for the status page
+                    "tailsDescription2": "None",
+                    "tailsProperty1": {},
+                    "tailsProperty2": {},
+                },
+                wingFlappingEnable: false,
+                wingFlappingStatus: "Disabled", //Output for the status page
+                wingsDefault: {
+                    "wings1": undefined, // change based on wing type
+                    "wings2": undefined,
+                    "wingsColor1": "Default", // change color based on your own preference
+                    "wingsColor2": "Default",
+                    "wingsCount": 6, // no. of wing flaps
+                    "wingsDelay": 500, // delay in ms
+                    "wingsState1": "Default", // change state of wings
+                    "wingsState2": "Default",
+                    "wingsDescription1": "None", //Output for the status page
+                    "wingsDescription2": "None",
+                },
+            },
+            profile6Saved: false,
+            profile6: {
+                earWigglingEnable: false,
+                earWigglingStatus: "Disabled", //Output for the status page
+                earsDefault: {
+                    "ears1": undefined, // change based on ear type
+                    "ears2": undefined,
+                    "earsColor1": ["#FF0000", "#EEE"], // change color based on your own preference
+                    "earsColor2": ["#9A0000", "#505050"],
+                    "earsCount": 12, // no. of ear wiggles
+                    "earsDelay": 175, // delay in ms
+                    "earsDescription1": "None",
+                    "earsDescription2": "None", //Output for the status page
+                    "earsProperty1": {},
+                    "earsProperty2": {},
+                },
+                tailWaggingEnable: false,
+                tailWaggingStatus: "Disabled", //Output for the status page
+                tailsDefault: {
+                    "tails1": undefined, // change based on tail type
+                    "tails2": undefined,
+                    "tailsColor1": "#440606", // change color based on your own preference
+                    "tailsColor2": "#440606",
+                    "tailsCount": 6, // no. of tail wags
+                    "tailsDelay": 800, // delay in ms
+                    "tailsDescription1": "None", //Output for the status page
+                    "tailsDescription2": "None",
+                    "tailsProperty1": {},
+                    "tailsProperty2": {},
+                },
+                wingFlappingEnable: false,
+                wingFlappingStatus: "Disabled", //Output for the status page
+                wingsDefault: {
+                    "wings1": undefined, // change based on wing type
+                    "wings2": undefined,
+                    "wingsColor1": "Default", // change color based on your own preference
+                    "wingsColor2": "Default",
+                    "wingsCount": 6, // no. of wing flaps
+                    "wingsDelay": 500, // delay in ms
+                    "wingsState1": "Default", // change state of wings
+                    "wingsState2": "Default",
+                    "wingsDescription1": "None", //Output for the status page
+                    "wingsDescription2": "None",
+                },
+			},
+            profile7Saved: false,
+            profile7: {
+                earWigglingEnable: false,
+                earWigglingStatus: "Disabled", //Output for the status page
+                earsDefault: {
+                    "ears1": undefined, // change based on ear type
+                    "ears2": undefined,
+                    "earsColor1": ["#FF0000", "#EEE"], // change color based on your own preference
+                    "earsColor2": ["#9A0000", "#505050"],
+                    "earsCount": 12, // no. of ear wiggles
+                    "earsDelay": 175, // delay in ms
+                    "earsDescription1": "None",
+                    "earsDescription2": "None", //Output for the status page
+                    "earsProperty1": {},
+                    "earsProperty2": {},
+                },
+                tailWaggingEnable: false,
+                tailWaggingStatus: "Disabled", //Output for the status page
+                tailsDefault: {
+                    "tails1": undefined, // change based on tail type
+                    "tails2": undefined,
+                    "tailsColor1": "#440606", // change color based on your own preference
+                    "tailsColor2": "#440606",
+                    "tailsCount": 6, // no. of tail wags
+                    "tailsDelay": 800, // delay in ms
+                    "tailsDescription1": "None", //Output for the status page
+                    "tailsDescription2": "None",
+                    "tailsProperty1": {},
+                    "tailsProperty2": {},
+                },
+                wingFlappingEnable: false,
+                wingFlappingStatus: "Disabled", //Output for the status page
+                wingsDefault: {
+                    "wings1": undefined, // change based on wing type
+                    "wings2": undefined,
+                    "wingsColor1": "Default", // change color based on your own preference
+                    "wingsColor2": "Default",
+                    "wingsCount": 6, // no. of wing flaps
+                    "wingsDelay": 500, // delay in ms
+                    "wingsState1": "Default", // change state of wings
+                    "wingsState2": "Default",
+                    "wingsDescription1": "None", //Output for the status page
+                    "wingsDescription2": "None",
+                },
+            },
+            profile8Saved: false,
+            profile8: {
+                earWigglingEnable: false,
+                earWigglingStatus: "Disabled", //Output for the status page
+                earsDefault: {
+                    "ears1": undefined, // change based on ear type
+                    "ears2": undefined,
+                    "earsColor1": ["#FF0000", "#EEE"], // change color based on your own preference
+                    "earsColor2": ["#9A0000", "#505050"],
+                    "earsCount": 12, // no. of ear wiggles
+                    "earsDelay": 175, // delay in ms
+                    "earsDescription1": "None",
+                    "earsDescription2": "None", //Output for the status page
+                    "earsProperty1": {},
+                    "earsProperty2": {},
+                },
+                tailWaggingEnable: false,
+                tailWaggingStatus: "Disabled", //Output for the status page
+                tailsDefault: {
+                    "tails1": undefined, // change based on tail type
+                    "tails2": undefined,
+                    "tailsColor1": "#440606", // change color based on your own preference
+                    "tailsColor2": "#440606",
+                    "tailsCount": 6, // no. of tail wags
+                    "tailsDelay": 800, // delay in ms
+                    "tailsDescription1": "None", //Output for the status page
+                    "tailsDescription2": "None",
+                    "tailsProperty1": {},
+                    "tailsProperty2": {},
+                },
+                wingFlappingEnable: false,
+                wingFlappingStatus: "Disabled", //Output for the status page
+                wingsDefault: {
+                    "wings1": undefined, // change based on wing type
+                    "wings2": undefined,
+                    "wingsColor1": "Default", // change color based on your own preference
+                    "wingsColor2": "Default",
+                    "wingsCount": 6, // no. of wing flaps
+                    "wingsDelay": 500, // delay in ms
+                    "wingsState1": "Default", // change state of wings
+                    "wingsState2": "Default",
+                    "wingsDescription1": "None", //Output for the status page
+                    "wingsDescription2": "None",
+                },
+            },
+            profile9Saved: false,
+            profile9: {
+                earWigglingEnable: false,
+                earWigglingStatus: "Disabled", //Output for the status page
+                earsDefault: {
+                    "ears1": undefined, // change based on ear type
+                    "ears2": undefined,
+                    "earsColor1": ["#FF0000", "#EEE"], // change color based on your own preference
+                    "earsColor2": ["#9A0000", "#505050"],
+                    "earsCount": 12, // no. of ear wiggles
+                    "earsDelay": 175, // delay in ms
+                    "earsDescription1": "None",
+                    "earsDescription2": "None", //Output for the status page
+                    "earsProperty1": {},
+                    "earsProperty2": {},
+                },
+                tailWaggingEnable: false,
+                tailWaggingStatus: "Disabled", //Output for the status page
+                tailsDefault: {
+                    "tails1": undefined, // change based on tail type
+                    "tails2": undefined,
+                    "tailsColor1": "#440606", // change color based on your own preference
+                    "tailsColor2": "#440606",
+                    "tailsCount": 6, // no. of tail wags
+                    "tailsDelay": 800, // delay in ms
+                    "tailsDescription1": "None", //Output for the status page
+                    "tailsDescription2": "None",
+                    "tailsProperty1": {},
+                    "tailsProperty2": {},
+                },
+                wingFlappingEnable: false,
+                wingFlappingStatus: "Disabled", //Output for the status page
+                wingsDefault: {
+                    "wings1": undefined, // change based on wing type
+                    "wings2": undefined,
+                    "wingsColor1": "Default", // change color based on your own preference
+                    "wingsColor2": "Default",
+                    "wingsCount": 6, // no. of wing flaps
+                    "wingsDelay": 500, // delay in ms
+                    "wingsState1": "Default", // change state of wings
+                    "wingsState2": "Default",
+                    "wingsDescription1": "None", //Output for the status page
+                    "wingsDescription2": "None",
+                },
             },
             windowTimer: {
                 changelog: 20000,
@@ -1661,7 +1931,7 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
     const confirmationState = {
         timeout: 60000, // milliseconds
         timer: null,
-        targets: ['ears', 'tails', 'wings', 'profile1', 'profile2', 'profile3', 'clearsettings'],
+        targets: ['ears', 'tails', 'wings', 'profile1', 'profile2', 'profile3', 'profile4', 'profile5', 'profile6', 'profile7', 'profile8', 'profile9', 'clearsettings'],
         reset() {
             for (const name of this.targets) {
                 this[name] = false;
@@ -2188,7 +2458,7 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
         const prof_number = `profile${number}`
     const profile = Player?.BCAR?.bcarSettings?.[prof_number] // const profile might be undefined
     switch (cmd) {
-        case 'profile1': case 'profile2': case 'profile3':
+        case 'profile1': case 'profile2': case 'profile3': case 'profile4': case 'profile5': case 'profile6': case 'profile7': case 'profile8': case 'profile9':
             ChatRoomSendLocal(
                 `<p style='background-color:#000452;color:#EEEEEE;'><b>Bondage Club Auto React +</b>
                  <br><span style="text-transform:capitalize">${prof_number}</span> preset:
@@ -2204,7 +2474,7 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
                  </p>`.replaceAll('\n', ''), wt.info
             );
             break; // this is important
-        case 'save1': case 'save2': case 'save3':
+        case 'save1': case 'save2': case 'save3': case 'save4': case 'save5': case 'save6': case 'save7': case 'save8': case 'save9':
             Player.BCAR.bcarSettings[`${prof_number}Saved`] = true;
             profile.earWigglingEnable = Player.BCAR.bcarSettings.earWigglingEnable;
             profile.earWigglingStatus = Player.BCAR.bcarSettings.earWigglingStatus;
@@ -2225,7 +2495,7 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
             );
             bcarSettingsSave();
             break;
-        case 'load1': case 'load2': case 'load3':
+        case 'load1': case 'load2': case 'load3': case 'load4': case 'load5': case 'load6': case 'load7': case 'load8': case 'load9':
             if (!Player.BCAR.bcarSettings[`${prof_number}Saved`]) {
                 ChatRoomSendLocal(
                     `<p style='background-color:#000452;color:#EEEEEE;'><b>Bondage Club Auto React +</b>
@@ -2269,7 +2539,7 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
 
             bcarSettingsSave();
             break;
-        case 'delete1': case 'delete2': case 'delete3':
+        case 'delete1': case 'delete2': case 'delete3': case 'delete4': case 'delete5': case 'delete6': case 'delete7': case 'delete8': case 'delete9':
             if (!Player.BCAR.bcarSettings[`${prof_number}Saved`]) {
                 ChatRoomSendLocal(
                     `<p style='background-color:#000452;color:#EEEEEE;'><b>Bondage Club Auto React +</b>
@@ -2296,12 +2566,31 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
                 <br>/bcar save1 - Saves current setup in Profile1.
                 <br>/bcar save2 - Saves current setup in Profile2.
                 <br>/bcar save3 - Saves current setup in Profile3.
+				<br>/bcar save4 - Saves current setup in Profile4.
+                <br>/bcar save5 - Saves current setup in Profile5.
+                <br>/bcar save6 - Saves current setup in Profile6.
+				<br>/bcar save7 - Saves current setup in Profile7.
+                <br>/bcar save8 - Saves current setup in Profile8.
+                <br>/bcar save9 - Saves current setup in Profile9.
                 <br>/bcar load1 - Loads the setup saved in Profile1.
                 <br>/bcar load2 - Loads the setup saved in Profile2.
                 <br>/bcar load3 - Loads the setup saved in Profile3.
+				<br>/bcar load4 - Loads the setup saved in Profile4.
+                <br>/bcar load5 - Loads the setup saved in Profile5.
+                <br>/bcar load6 - Loads the setup saved in Profile6.
+				<br>/bcar load7 - Loads the setup saved in Profile7.
+                <br>/bcar load8 - Loads the setup saved in Profile8.
+                <br>/bcar load9 - Loads the setup saved in Profile9.
                 <br>/bcar profile1 - Shows which setup is saved in Profile1.
                 <br>/bcar profile2 - Shows which setup is saved in Profile2.
                 <br>/bcar profile3 - Shows which setup is saved in Profile3.
+				<br>/bcar profile4 - Shows which setup is saved in Profile4.
+                <br>/bcar profile5 - Shows which setup is saved in Profile5.
+                <br>/bcar profile6 - Shows which setup is saved in Profile6.
+				<br>/bcar profile7 - Shows which setup is saved in Profile7.
+                <br>/bcar profile8 - Shows which setup is saved in Profile8.
+                <br>/bcar profile9 - Shows which setup is saved in Profile9.
+
                 </p>`.replaceAll('\n', ''), wt.help
             );
     }
@@ -2560,10 +2849,160 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
                 // })
                 ChatRoomSendLocal(
                     `<p style='background-color:#000452;color:#EEEEEE;'><b>Bondage Club Auto React +</b>
-                        <br>ile3 was cleared!
+                        <br>profile3 was cleared!
                         </p>`.replaceAll('\n', ''), wt.info
           );
             Player.BCAR.bcarSettings.profile3Saved = false
+        }
+		    if (confirmationState.profile4) {
+                s.profile4.earsDefault = { earsDescription1: "None", earsDescription2: "None" };
+                s.profile4.earWigglingEnable = false;
+                s.profile4.earWigglingStatus = "Disabled";
+
+                s.profile4.tailsDefault = { tailsDescription1: "None", tailsDescription2: "None" };
+                s.profile4.tailWaggingEnable = false;
+                s.profile4.tailWaggingStatus = "Disabled";
+
+                s.profile4.wingsDefault = { wingsDescription1: "None", wingsDescription2: "None" };
+                s.profile4.wingFlappingEnable = false;
+                s.profile4.wingFlappingStatus = "Disabled";
+                // this can be made even shorter like this:
+                // ['ear', 'tail', 'wing'].forEach(pref => {
+                //   profile[`${pref}sDefault`] = {[`${pref}sDescription1`]: "None", [`${pref}sDescription2`]: "None"};
+                //   profile[`${pref}FlappingEnable`] = false;
+                //   profile[`${pref}FlappingStatus`]= "Disabled";
+                // })
+                ChatRoomSendLocal(
+                    `<p style='background-color:#000452;color:#EEEEEE;'><b>Bondage Club Auto React +</b>
+                        <br>profile4 was cleared!
+                        </p>`.replaceAll('\n', ''), wt.info
+          );
+            Player.BCAR.bcarSettings.profile4Saved = false
+        }
+            if (confirmationState.profile5) {
+                s.profile5.earsDefault = { earsDescription1: "None", earsDescription2: "None" };
+                s.profile5.earWigglingEnable = false;
+                s.profile5.earWigglingStatus = "Disabled";
+
+                s.profile5.tailsDefault = { tailsDescription1: "None", tailsDescription2: "None" };
+                s.profile5.tailWaggingEnable = false;
+                s.profile5.tailWaggingStatus = "Disabled";
+
+                s.profile5.wingsDefault = { wingsDescription1: "None", wingsDescription2: "None" };
+                s.profile5.wingFlappingEnable = false;
+                s.profile5.wingFlappingStatus = "Disabled";
+                // this can be made even shorter like this:
+                // ['ear', 'tail', 'wing'].forEach(pref => {
+                //   profile[`${pref}sDefault`] = {[`${pref}sDescription1`]: "None", [`${pref}sDescription2`]: "None"};
+                //   profile[`${pref}FlappingEnable`] = false;
+                //   profile[`${pref}FlappingStatus`]= "Disabled";
+                // })
+                ChatRoomSendLocal(
+                    `<p style='background-color:#000452;color:#EEEEEE;'><b>Bondage Club Auto React +</b>
+                        <br>profile5 was cleared!
+                        </p>`.replaceAll('\n', ''), wt.info
+          );
+            Player.BCAR.bcarSettings.profile5Saved = false
+        }
+            if (confirmationState.profile6) {
+                s.profile6.earsDefault = { earsDescription1: "None", earsDescription2: "None" };
+                s.profile6.earWigglingEnable = false;
+                s.profile6.earWigglingStatus = "Disabled";
+
+                s.profile6.tailsDefault = { tailsDescription1: "None", tailsDescription2: "None" };
+                s.profile6.tailWaggingEnable = false;
+                s.profile6.tailWaggingStatus = "Disabled";
+
+                s.profile6.wingsDefault = { wingsDescription1: "None", wingsDescription2: "None" };
+                s.profile6.wingFlappingEnable = false;
+                s.profile6.wingFlappingStatus = "Disabled";
+                // this can be made even shorter like this:
+                // ['ear', 'tail', 'wing'].forEach(pref => {
+                //   profile[`${pref}sDefault`] = {[`${pref}sDescription1`]: "None", [`${pref}sDescription2`]: "None"};
+                //   profile[`${pref}FlappingEnable`] = false;
+                //   profile[`${pref}FlappingStatus`]= "Disabled";
+                // })
+                ChatRoomSendLocal(
+                    `<p style='background-color:#000452;color:#EEEEEE;'><b>Bondage Club Auto React +</b>
+                        <br>profile6 was cleared!
+                        </p>`.replaceAll('\n', ''), wt.info
+          );
+            Player.BCAR.bcarSettings.profile6Saved = false
+        }
+		    if (confirmationState.profile7) {
+                s.profile7.earsDefault = { earsDescription1: "None", earsDescription2: "None" };
+                s.profile7.earWigglingEnable = false;
+                s.profile7.earWigglingStatus = "Disabled";
+
+                s.profile7.tailsDefault = { tailsDescription1: "None", tailsDescription2: "None" };
+                s.profile7.tailWaggingEnable = false;
+                s.profile7.tailWaggingStatus = "Disabled";
+
+                s.profile7.wingsDefault = { wingsDescription1: "None", wingsDescription2: "None" };
+                s.profile7.wingFlappingEnable = false;
+                s.profile7.wingFlappingStatus = "Disabled";
+                // this can be made even shorter like this:
+                // ['ear', 'tail', 'wing'].forEach(pref => {
+                //   profile[`${pref}sDefault`] = {[`${pref}sDescription1`]: "None", [`${pref}sDescription2`]: "None"};
+                //   profile[`${pref}FlappingEnable`] = false;
+                //   profile[`${pref}FlappingStatus`]= "Disabled";
+                // })
+                ChatRoomSendLocal(
+                    `<p style='background-color:#000452;color:#EEEEEE;'><b>Bondage Club Auto React +</b>
+                        <br>profile7 was cleared!
+                        </p>`.replaceAll('\n', ''), wt.info
+          );
+            Player.BCAR.bcarSettings.profile7Saved = false
+        }
+            if (confirmationState.profile8) {
+                s.profile8.earsDefault = { earsDescription1: "None", earsDescription2: "None" };
+                s.profile8.earWigglingEnable = false;
+                s.profile8.earWigglingStatus = "Disabled";
+
+                s.profile8.tailsDefault = { tailsDescription1: "None", tailsDescription2: "None" };
+                s.profile8.tailWaggingEnable = false;
+                s.profile8.tailWaggingStatus = "Disabled";
+
+                s.profile8.wingsDefault = { wingsDescription1: "None", wingsDescription2: "None" };
+                s.profile8.wingFlappingEnable = false;
+                s.profile8.wingFlappingStatus = "Disabled";
+                // this can be made even shorter like this:
+                // ['ear', 'tail', 'wing'].forEach(pref => {
+                //   profile[`${pref}sDefault`] = {[`${pref}sDescription1`]: "None", [`${pref}sDescription2`]: "None"};
+                //   profile[`${pref}FlappingEnable`] = false;
+                //   profile[`${pref}FlappingStatus`]= "Disabled";
+                // })
+                ChatRoomSendLocal(
+                    `<p style='background-color:#000452;color:#EEEEEE;'><b>Bondage Club Auto React +</b>
+                        <br>profile8 was cleared!
+                        </p>`.replaceAll('\n', ''), wt.info
+          );
+            Player.BCAR.bcarSettings.profile8Saved = false
+        }
+            if (confirmationState.profile9) {
+                s.profile9.earsDefault = { earsDescription1: "None", earsDescription2: "None" };
+                s.profile9.earWigglingEnable = false;
+                s.profile9.earWigglingStatus = "Disabled";
+
+                s.profile9.tailsDefault = { tailsDescription1: "None", tailsDescription2: "None" };
+                s.profile9.tailWaggingEnable = false;
+                s.profile9.tailWaggingStatus = "Disabled";
+
+                s.profile9.wingsDefault = { wingsDescription1: "None", wingsDescription2: "None" };
+                s.profile9.wingFlappingEnable = false;
+                s.profile9.wingFlappingStatus = "Disabled";
+                // this can be made even shorter like this:
+                // ['ear', 'tail', 'wing'].forEach(pref => {
+                //   profile[`${pref}sDefault`] = {[`${pref}sDescription1`]: "None", [`${pref}sDescription2`]: "None"};
+                //   profile[`${pref}FlappingEnable`] = false;
+                //   profile[`${pref}FlappingStatus`]= "Disabled";
+                // })
+                ChatRoomSendLocal(
+                    `<p style='background-color:#000452;color:#EEEEEE;'><b>Bondage Club Auto React +</b>
+                        <br>profile9 was cleared!
+                        </p>`.replaceAll('\n', ''), wt.info
+          );
+            Player.BCAR.bcarSettings.profile9Saved = false
         }
             if (confirmationState.clearsettings) {
                 ChatRoomSendLocal(
@@ -3618,12 +4057,30 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
                     '/bcar save1 - Saves current setup in Profile1.',
                     '/bcar save2 - Saves current setup in Profile2.',
                     '/bcar save3 - Saves current setup in Profile3.',
+					'/bcar save4 - Saves current setup in Profile4.',
+                    '/bcar save5 - Saves current setup in Profile5.',
+                    '/bcar save6 - Saves current setup in Profile6.',
+					'/bcar save7 - Saves current setup in Profile7.',
+                    '/bcar save8 - Saves current setup in Profile8.',
+                    '/bcar save9 - Saves current setup in Profile9.',
                     '/bcar load1 - Loads the setup saved in Profile1.',
                     '/bcar load2 - Loads the setup saved in Profile2.',
                     '/bcar load3 - Loads the setup saved in Profile3.',
+					'/bcar load4 - Loads the setup saved in Profile4.',
+                    '/bcar load5 - Loads the setup saved in Profile5.',
+                    '/bcar load6 - Loads the setup saved in Profile6.',
+					'/bcar load7 - Loads the setup saved in Profile7.',
+                    '/bcar load8 - Loads the setup saved in Profile8.',
+                    '/bcar load9 - Loads the setup saved in Profile9.',
                     '/bcar profile1 - Shows which setup is saved in Profile1.',
                     '/bcar profile2 - Shows which setup is saved in Profile2.',
                     '/bcar profile3 - Shows which setup is saved in Profile3.',
+					'/bcar profile4 - Shows which setup is saved in Profile4.',
+                    '/bcar profile5 - Shows which setup is saved in Profile5.',
+                    '/bcar profile6 - Shows which setup is saved in Profile6.',
+					'/bcar profile7 - Shows which setup is saved in Profile7.',
+                    '/bcar profile8 - Shows which setup is saved in Profile8.',
+                    '/bcar profile9 - Shows which setup is saved in Profile9.',
                 ],
             },
             { // 8
@@ -4453,42 +4910,116 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
         baseRun("BCAR+ Profiles");
 
         // Save Profile 1             [BUTTON]
-        DrawText("Profile 1:", 570, getYPos(0), "Black", "Gray");
+        DrawText("Profile 1:", 570, getYPos(0) - 12, "Black", "Gray");
         MainCanvas.textAlign = "center";
-        DrawButton(500 + 250, getYPos(0) - 32, 200, 64, "Save", "White", undefined, "Save Profile 1", true);
+        DrawButton(500 + 250, getYPos(0) - 48, 200, 64, "Save", "White", undefined, "Save Profile 1", true);
 
         // Load Profile 1             [BUTTON]
-        DrawButton(500 + 500, getYPos(0) - 32, 200, 64, "Load", "White", undefined, "Load Profile 1", true);
+        DrawButton(500 + 500, getYPos(0) - 48, 200, 64, "Load", "White", undefined, "Load Profile 1", true);
 
         // Delete Profile 1           [BUTTON]
-        DrawButton(500 + 750, getYPos(0) - 32, 200, 64, "Delete", "IndianRed", undefined, "Delete Profile 1", true);
+        DrawButton(500 + 750, getYPos(0) - 48, 200, 64, "Delete", "IndianRed", undefined, "Delete Profile 1", true);
         MainCanvas.textAlign = "left";
 
         // Save Profile 2             [BUTTON]
-        DrawText("Profile 2:", 500, getYPos(1), "Black", "Gray");
+        DrawText("Profile 2:", 570, getYPos(1) - 28, "Black", "Gray");
         MainCanvas.textAlign = "center";
-        DrawButton(500 + 250, getYPos(1) - 32, 200, 64, "Save", "White", undefined, "Save Profile 2", true);
+        DrawButton(500 + 250, getYPos(1) - 64, 200, 64, "Save", "White", undefined, "Save Profile 2", true);
 
         // Load Profile 2             [BUTTON]
-        DrawButton(500 + 500, getYPos(1) - 32, 200, 64, "Load", "White", undefined, "Load Profile 2", true);
+        DrawButton(500 + 500, getYPos(1) - 64, 200, 64, "Load", "White", undefined, "Load Profile 2", true);
 
         // Delete Profile 2           [BUTTON]
-        DrawButton(500 + 750, getYPos(1) - 32, 200, 64, "Delete", "IndianRed", undefined, "Delete Profile 2", true);
+        DrawButton(500 + 750, getYPos(1) - 64, 200, 64, "Delete", "IndianRed", undefined, "Delete Profile 2", true);
         MainCanvas.textAlign = "left";
 
         // Save Profile 3             [BUTTON]
-        DrawText("Profile 3:", 500, getYPos(2), "Black", "Gray");
+        DrawText("Profile 3:", 570, getYPos(2) - 44, "Black", "Gray");
         MainCanvas.textAlign = "center";
-        DrawButton(500 + 250, getYPos(2) - 32, 200, 64, "Save", "White", undefined, "Save Profile 3", true);
+        DrawButton(500 + 250, getYPos(2) - 80, 200, 64, "Save", "White", undefined, "Save Profile 3", true);
 
         // Load Profile 3             [BUTTON]
-        DrawButton(500 + 500, getYPos(2) - 32, 200, 64, "Load", "White", undefined, "Load Profile 3", true);
+        DrawButton(500 + 500, getYPos(2) - 80, 200, 64, "Load", "White", undefined, "Load Profile 3", true);
 
         // Delete Profile 3           [BUTTON]
-        DrawButton(500 + 750, getYPos(2) - 32, 200, 64, "Delete", "IndianRed", undefined, "Delete Profile 3", true);
+        DrawButton(500 + 750, getYPos(2) - 80, 200, 64, "Delete", "IndianRed", undefined, "Delete Profile 3", true);
+		MainCanvas.textAlign = "left";
 
-        if (PreferenceMessage != "")
+        // Save Profile 4             [BUTTON]
+        DrawText("Profile 4:", 570, getYPos(3) - 60, "Black", "Gray");
+        MainCanvas.textAlign = "center";
+        DrawButton(500 + 250, getYPos(3) - 96, 200, 64, "Save", "White", undefined, "Save Profile 4", true);
+
+        // Load Profile 4             [BUTTON]
+        DrawButton(500 + 500, getYPos(3) - 96, 200, 64, "Load", "White", undefined, "Load Profile 4", true);
+
+        // Delete Profile 4           [BUTTON]
+        DrawButton(500 + 750, getYPos(3) - 96, 200, 64, "Delete", "IndianRed", undefined, "Delete Profile 4", true);
+        MainCanvas.textAlign = "left";
+
+		// Save Profile 5             [BUTTON]
+        DrawText("Profile 5:", 570, getYPos(4) - 76, "Black", "Gray");
+        MainCanvas.textAlign = "center";
+        DrawButton(500 + 250, getYPos(4) - 112, 200, 64, "Save", "White", undefined, "Save Profile 5", true);
+
+        // Load Profile 5             [BUTTON]
+        DrawButton(500 + 500, getYPos(4) - 112, 200, 64, "Load", "White", undefined, "Load Profile 5", true);
+
+        // Delete Profile 5           [BUTTON]
+        DrawButton(500 + 750, getYPos(4) - 112, 200, 64, "Delete", "IndianRed", undefined, "Delete Profile 5", true);
+        MainCanvas.textAlign = "left";
+
+		// Save Profile 6             [BUTTON]
+        DrawText("Profile 6:", 570, getYPos(5) - 92, "Black", "Gray");
+        MainCanvas.textAlign = "center";
+        DrawButton(500 + 250, getYPos(5) - 128, 200, 64, "Save", "White", undefined, "Save Profile 6", true);
+
+        // Load Profile 6             [BUTTON]
+        DrawButton(500 + 500, getYPos(5) - 128, 200, 64, "Load", "White", undefined, "Load Profile 6", true);
+
+        // Delete Profile 6           [BUTTON]
+        DrawButton(500 + 750, getYPos(5) - 128, 200, 64, "Delete", "IndianRed", undefined, "Delete Profile 6", true);
+        MainCanvas.textAlign = "left";
+
+		// Save Profile 7             [BUTTON]
+        DrawText("Profile 7:", 570, getYPos(6) - 108, "Black", "Gray");
+        MainCanvas.textAlign = "center";
+        DrawButton(500 + 250, getYPos(6) - 144, 200, 64, "Save", "White", undefined, "Save Profile 7", true);
+
+        // Load Profile 7             [BUTTON]
+        DrawButton(500 + 500, getYPos(6) - 144, 200, 64, "Load", "White", undefined, "Load Profile 7", true);
+
+        // Delete Profile 7           [BUTTON]
+        DrawButton(500 + 750, getYPos(6) - 144, 200, 64, "Delete", "IndianRed", undefined, "Delete Profile 7", true);
+        MainCanvas.textAlign = "left";
+
+		// Save Profile 8             [BUTTON]
+        DrawText("Profile 8:", 570, getYPos(7) - 124, "Black", "Gray");
+        MainCanvas.textAlign = "center";
+        DrawButton(500 + 250, getYPos(7) - 160, 200, 64, "Save", "White", undefined, "Save Profile 8", true);
+
+        // Load Profile 8             [BUTTON]
+        DrawButton(500 + 500, getYPos(7) - 160, 200, 64, "Load", "White", undefined, "Load Profile 8", true);
+
+        // Delete Profile 8           [BUTTON]
+        DrawButton(500 + 750, getYPos(7) - 160, 200, 64, "Delete", "IndianRed", undefined, "Delete Profile 8", true);
+        MainCanvas.textAlign = "left";
+
+		// Save Profile 9             [BUTTON]
+        DrawText("Profile 9:", 570, getYPos(8) - 140, "Black", "Gray");
+        MainCanvas.textAlign = "center";
+        DrawButton(500 + 250, getYPos(8) - 178, 200, 64, "Save", "White", undefined, "Save Profile 9", true);
+
+        // Load Profile 9             [BUTTON]
+        DrawButton(500 + 500, getYPos(8) - 178, 200, 64, "Load", "White", undefined, "Load Profile 9", true);
+
+        // Delete Profile 9           [BUTTON]
+        DrawButton(500 + 750, getYPos(8) - 178, 200, 64, "Delete", "IndianRed", undefined, "Delete Profile 9", true);
+        MainCanvas.textAlign = "left";
+
+		if (PreferenceMessage != "")
             DrawText(PreferenceMessage, 1000, 125, "Red", "Black");
+
 
     }
     w.PreferenceSubscreenBCARProfilesExit = function () {
@@ -4739,6 +5270,486 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
                     bcarSettingsSave();
                 }
             }
+
+		// Save Profile 4             [BUTTON]
+        if (MouseIn(500 + 250, getYPos(3) - 32, 200, 64)) {
+            Player.BCAR.bcarSettings.profile4Saved = true;
+            Player.BCAR.bcarSettings.profile4.earWigglingEnable = Player.BCAR.bcarSettings.earWigglingEnable;
+            Player.BCAR.bcarSettings.profile4.earWigglingStatus = Player.BCAR.bcarSettings.earWigglingStatus;
+            Player.BCAR.bcarSettings.profile4.earsDefault = copy_object(Player.BCAR.bcarSettings.earsDefault);
+
+            Player.BCAR.bcarSettings.profile4.tailWaggingEnable = Player.BCAR.bcarSettings.tailWaggingEnable;
+            Player.BCAR.bcarSettings.profile4.tailWaggingStatus = Player.BCAR.bcarSettings.tailWaggingStatus;
+            Player.BCAR.bcarSettings.profile4.tailsDefault = copy_object(Player.BCAR.bcarSettings.tailsDefault);
+
+            Player.BCAR.bcarSettings.profile4.wingFlappingEnable = Player.BCAR.bcarSettings.wingFlappingEnable;
+            Player.BCAR.bcarSettings.profile4.wingFlappingStatus = Player.BCAR.bcarSettings.wingFlappingStatus;
+            Player.BCAR.bcarSettings.profile4.wingsDefault = copy_object(Player.BCAR.bcarSettings.wingsDefault);
+            PreferenceMessage = "Profile 4 was saved.";
+            bcarSettingsSave();
+        }
+
+        // Load Profile 4             [BUTTON]
+        if (MouseIn(500 + 550, getYPos(3) - 32, 200, 64))
+            if (!Player.BCAR.bcarSettings.profile4Saved) {
+                PreferenceMessage = "Profile 4 not found.";
+            }
+            else {
+                const loadedprofile4 = Player.BCAR.bcarSettings.profile4;
+                Player.BCAR.bcarSettings.earWigglingEnable = loadedprofile4.earWigglingEnable;
+                Player.BCAR.bcarSettings.earWigglingStatus = loadedprofile4.earWigglingStatus;
+                Player.BCAR.bcarSettings.tailWaggingEnable = loadedprofile4.tailWaggingEnable;
+                Player.BCAR.bcarSettings.tailWaggingStatus = loadedprofile4.tailWaggingStatus;
+                Player.BCAR.bcarSettings.wingFlappingEnable = loadedprofile4.wingFlappingEnable;
+                Player.BCAR.bcarSettings.wingFlappingStatus = loadedprofile4.wingFlappingStatus;
+                Player.BCAR.bcarSettings.earsDefault = copy_object(loadedprofile4.earsDefault);
+                Player.BCAR.bcarSettings.tailsDefault = copy_object(loadedprofile4.tailsDefault);
+                Player.BCAR.bcarSettings.wingsDefault = copy_object(loadedprofile4.wingsDefault);
+
+                if (Player.BCAR.bcarSettings.earsDefault?.ears1) {
+                    const loadedEars1 = InventoryWear(Player, Player.BCAR.bcarSettings.earsDefault.ears1, "HairAccessory2", Player.BCAR.bcarSettings.earsDefault.earsColor1);
+                    if (loadedEars1) loadedEars1.Property = copy_object(Player.BCAR.bcarSettings.earsDefault.earsProperty1 ?? {});
+                } else {
+                    InventoryRemove(Player, "HairAccessory2");
+                }
+                if (Player.BCAR.bcarSettings.tailsDefault?.tails1) {
+                    const loadedTail1 = InventoryWear(Player, Player.BCAR.bcarSettings.tailsDefault.tails1, "TailStraps", Player.BCAR.bcarSettings.tailsDefault.tailsColor1);
+                    if (loadedTail1) loadedTail1.Property = copy_object(Player.BCAR.bcarSettings.tailsDefault.tailsProperty1 ?? {});
+                } else {
+                    InventoryRemove(Player, "TailStraps");
+                }
+                if (Player.BCAR.bcarSettings.wingsDefault?.wings1) {
+                    InventoryWear(Player, Player.BCAR.bcarSettings.wingsDefault.wings1, "Wings", Player.BCAR.bcarSettings.wingsDefault.wingsColor1);
+                } else {
+                    InventoryRemove(Player, "Wings");
+                }
+                PreferenceMessage = "Profile 4 was loaded.";
+                bcarSettingsSave();
+            }
+
+        // Delete Profile 4           [BUTTON]
+        if (MouseIn(500 + 750, getYPos(3) - 32, 200, 64))
+            if (!Player.BCAR.bcarSettings.profile4Saved) {
+                PreferenceMessage = "Profile 4 not found.";
+            }
+            else {
+                if (Player.BCAR.bcarSettings.profile4Saved) {
+                    Player.BCAR.bcarSettings.profile4.earsDefault = { earsDescription1: "None", earsDescription2: "None" };
+                    Player.BCAR.bcarSettings.profile4.earWigglingEnable = false;
+                    Player.BCAR.bcarSettings.profile4.earWigglingStatus = "Disabled";
+
+                    Player.BCAR.bcarSettings.profile4.tailsDefault = { tailsDescription1: "None", tailsDescription2: "None" };
+                    Player.BCAR.bcarSettings.profile4.tailWaggingEnable = false;
+                    Player.BCAR.bcarSettings.profile4.tailWaggingStatus = "Disabled";
+
+                    Player.BCAR.bcarSettings.profile4.wingsDefault = { wingsDescription1: "None", wingsDescription2: "None" };
+                    Player.BCAR.bcarSettings.profile4.wingFlappingEnable = false;
+                    Player.BCAR.bcarSettings.profile4.wingFlappingStatus = "Disabled";
+                    Player.BCAR.bcarSettings.profile4Saved = false;
+                    PreferenceMessage = "Profile 4 was deleted.";
+                    bcarSettingsSave();
+                }
+            }
+
+        // Save Profile 5             [BUTTON]
+        if (MouseIn(500 + 250, getYPos(4) - 32, 200, 64)) {
+            Player.BCAR.bcarSettings.profile5Saved = true;
+            Player.BCAR.bcarSettings.profile5.earWigglingEnable = Player.BCAR.bcarSettings.earWigglingEnable;
+            Player.BCAR.bcarSettings.profile5.earWigglingStatus = Player.BCAR.bcarSettings.earWigglingStatus;
+            Player.BCAR.bcarSettings.profile5.earsDefault = copy_object(Player.BCAR.bcarSettings.earsDefault);
+
+            Player.BCAR.bcarSettings.profile5.tailWaggingEnable = Player.BCAR.bcarSettings.tailWaggingEnable;
+            Player.BCAR.bcarSettings.profile5.tailWaggingStatus = Player.BCAR.bcarSettings.tailWaggingStatus;
+            Player.BCAR.bcarSettings.profile5.tailsDefault = copy_object(Player.BCAR.bcarSettings.tailsDefault);
+
+            Player.BCAR.bcarSettings.profile5.wingFlappingEnable = Player.BCAR.bcarSettings.wingFlappingEnable;
+            Player.BCAR.bcarSettings.profile5.wingFlappingStatus = Player.BCAR.bcarSettings.wingFlappingStatus;
+            Player.BCAR.bcarSettings.profile5.wingsDefault = copy_object(Player.BCAR.bcarSettings.wingsDefault);
+            PreferenceMessage = "Profile 5 was saved.";
+            bcarSettingsSave();
+        }
+
+        // Load Profile 5             [BUTTON]
+        if (MouseIn(500 + 550, getYPos(4) - 32, 200, 64))
+            if (!Player.BCAR.bcarSettings.profile5Saved) {
+                PreferenceMessage = "Profile 5 not found.";
+            }
+            else {
+                const loadedprofile5 = Player.BCAR.bcarSettings.profile5;
+                Player.BCAR.bcarSettings.earWigglingEnable = loadedprofile5.earWigglingEnable;
+                Player.BCAR.bcarSettings.earWigglingStatus = loadedprofile5.earWigglingStatus;
+                Player.BCAR.bcarSettings.tailWaggingEnable = loadedprofile5.tailWaggingEnable;
+                Player.BCAR.bcarSettings.tailWaggingStatus = loadedprofile5.tailWaggingStatus;
+                Player.BCAR.bcarSettings.wingFlappingEnable = loadedprofile5.wingFlappingEnable;
+                Player.BCAR.bcarSettings.wingFlappingStatus = loadedprofile5.wingFlappingStatus;
+                Player.BCAR.bcarSettings.earsDefault = copy_object(loadedprofile5.earsDefault);
+                Player.BCAR.bcarSettings.tailsDefault = copy_object(loadedprofile5.tailsDefault);
+                Player.BCAR.bcarSettings.wingsDefault = copy_object(loadedprofile5.wingsDefault);
+
+                if (Player.BCAR.bcarSettings.earsDefault?.ears1) {
+                    const loadedEars2 = InventoryWear(Player, Player.BCAR.bcarSettings.earsDefault.ears1, "HairAccessory2", Player.BCAR.bcarSettings.earsDefault.earsColor1);
+                    if (loadedEars2) loadedEars2.Property = copy_object(Player.BCAR.bcarSettings.earsDefault.earsProperty1 ?? {});
+                } else {
+                    InventoryRemove(Player, "HairAccessory2");
+                }
+                if (Player.BCAR.bcarSettings.tailsDefault?.tails1) {
+                    const loadedTail2 = InventoryWear(Player, Player.BCAR.bcarSettings.tailsDefault.tails1, "TailStraps", Player.BCAR.bcarSettings.tailsDefault.tailsColor1);
+                    if (loadedTail2) loadedTail2.Property = copy_object(Player.BCAR.bcarSettings.tailsDefault.tailsProperty1 ?? {});
+                } else {
+                    InventoryRemove(Player, "TailStraps");
+                }
+                if (Player.BCAR.bcarSettings.wingsDefault?.wings1) {
+                    InventoryWear(Player, Player.BCAR.bcarSettings.wingsDefault.wings1, "Wings", Player.BCAR.bcarSettings.wingsDefault.wingsColor1);
+                } else {
+                    InventoryRemove(Player, "Wings");
+                }
+                PreferenceMessage = "Profile 5 was loaded.";
+                bcarSettingsSave();
+            }
+
+        // Delete Profile 5           [BUTTON]
+        if (MouseIn(500 + 750, getYPos(4) - 32, 200, 64))
+            if (!Player.BCAR.bcarSettings.profile5Saved) {
+                PreferenceMessage = "Profile 5 not found.";
+            }
+            else {
+                if (Player.BCAR.bcarSettings.profile5Saved) {
+                    Player.BCAR.bcarSettings.profile5.earsDefault = { earsDescription1: "None", earsDescription2: "None" };
+                    Player.BCAR.bcarSettings.profile5.earWigglingEnable = false;
+                    Player.BCAR.bcarSettings.profile5.earWigglingStatus = "Disabled";
+
+                    Player.BCAR.bcarSettings.profile5.tailsDefault = { tailsDescription1: "None", tailsDescription2: "None" };
+                    Player.BCAR.bcarSettings.profile5.tailWaggingEnable = false;
+                    Player.BCAR.bcarSettings.profile5.tailWaggingStatus = "Disabled";
+
+                    Player.BCAR.bcarSettings.profile5.wingsDefault = { wingsDescription1: "None", wingsDescription2: "None" };
+                    Player.BCAR.bcarSettings.profile5.wingFlappingEnable = false;
+                    Player.BCAR.bcarSettings.profile5.wingFlappingStatus = "Disabled";
+                    Player.BCAR.bcarSettings.profile5Saved = false;
+                    PreferenceMessage = "Profile 5 was deleted.";
+                    bcarSettingsSave();
+                }
+            }
+
+        // Save Profile 6             [BUTTON]
+        if (MouseIn(500 + 250, getYPos(5) - 32, 200, 64)) {
+            Player.BCAR.bcarSettings.profile6Saved = true;
+            Player.BCAR.bcarSettings.profile6.earWigglingEnable = Player.BCAR.bcarSettings.earWigglingEnable;
+            Player.BCAR.bcarSettings.profile6.earWigglingStatus = Player.BCAR.bcarSettings.earWigglingStatus;
+            Player.BCAR.bcarSettings.profile6.earsDefault = copy_object(Player.BCAR.bcarSettings.earsDefault);
+
+            Player.BCAR.bcarSettings.profile6.tailWaggingEnable = Player.BCAR.bcarSettings.tailWaggingEnable;
+            Player.BCAR.bcarSettings.profile6.tailWaggingStatus = Player.BCAR.bcarSettings.tailWaggingStatus;
+            Player.BCAR.bcarSettings.profile6.tailsDefault = copy_object(Player.BCAR.bcarSettings.tailsDefault);
+
+            Player.BCAR.bcarSettings.profile6.wingFlappingEnable = Player.BCAR.bcarSettings.wingFlappingEnable;
+            Player.BCAR.bcarSettings.profile6.wingFlappingStatus = Player.BCAR.bcarSettings.wingFlappingStatus;
+            Player.BCAR.bcarSettings.profile6.wingsDefault = copy_object(Player.BCAR.bcarSettings.wingsDefault);
+            PreferenceMessage = "Profile 6 was saved.";
+            bcarSettingsSave();
+        }
+
+        // Load Profile 6             [BUTTON]
+        if (MouseIn(500 + 550, getYPos(5) - 32, 200, 64))
+            if (!Player.BCAR.bcarSettings.profile6Saved) {
+                PreferenceMessage = "Profile 6 not found.";
+            }
+            else {
+                const loadedprofile6 = Player.BCAR.bcarSettings.profile6;
+                Player.BCAR.bcarSettings.earWigglingEnable = loadedprofile6.earWigglingEnable;
+                Player.BCAR.bcarSettings.earWigglingStatus = loadedprofile6.earWigglingStatus;
+                Player.BCAR.bcarSettings.tailWaggingEnable = loadedprofile6.tailWaggingEnable;
+                Player.BCAR.bcarSettings.tailWaggingStatus = loadedprofile6.tailWaggingStatus;
+                Player.BCAR.bcarSettings.wingFlappingEnable = loadedprofile6.wingFlappingEnable;
+                Player.BCAR.bcarSettings.wingFlappingStatus = loadedprofile6.wingFlappingStatus;
+                Player.BCAR.bcarSettings.earsDefault = copy_object(loadedprofile6.earsDefault);
+                Player.BCAR.bcarSettings.tailsDefault = copy_object(loadedprofile6.tailsDefault);
+                Player.BCAR.bcarSettings.wingsDefault = copy_object(loadedprofile6.wingsDefault);
+
+                if (Player.BCAR.bcarSettings.earsDefault?.ears1) {
+                    const loadedEars3 = InventoryWear(Player, Player.BCAR.bcarSettings.earsDefault.ears1, "HairAccessory2", Player.BCAR.bcarSettings.earsDefault.earsColor1);
+                    if (loadedEars3) loadedEars3.Property = copy_object(Player.BCAR.bcarSettings.earsDefault.earsProperty1 ?? {});
+                } else {
+                    InventoryRemove(Player, "HairAccessory2");
+                }
+                if (Player.BCAR.bcarSettings.tailsDefault?.tails1) {
+                    const loadedTail3 = InventoryWear(Player, Player.BCAR.bcarSettings.tailsDefault.tails1, "TailStraps", Player.BCAR.bcarSettings.tailsDefault.tailsColor1);
+                    if (loadedTail3) loadedTail3.Property = copy_object(Player.BCAR.bcarSettings.tailsDefault.tailsProperty1 ?? {});
+                } else {
+                    InventoryRemove(Player, "TailStraps");
+                }
+                if (Player.BCAR.bcarSettings.wingsDefault?.wings1) {
+                    InventoryWear(Player, Player.BCAR.bcarSettings.wingsDefault.wings1, "Wings", Player.BCAR.bcarSettings.wingsDefault.wingsColor1);
+                } else {
+                    InventoryRemove(Player, "Wings");
+                }
+                PreferenceMessage = "Profile 6 was loaded.";
+                bcarSettingsSave();
+            }
+
+        // Delete Profile 6           [BUTTON]
+        if (MouseIn(500 + 750, getYPos(5) - 32, 200, 64))
+            if (!Player.BCAR.bcarSettings.profile6Saved) {
+                PreferenceMessage = "Profile 6 not found.";
+            }
+            else {
+                if (Player.BCAR.bcarSettings.profile6Saved) {
+                    Player.BCAR.bcarSettings.profile6.earsDefault = { earsDescription1: "None", earsDescription2: "None" };
+                    Player.BCAR.bcarSettings.profile6.earWigglingEnable = false;
+                    Player.BCAR.bcarSettings.profile6.earWigglingStatus = "Disabled";
+
+                    Player.BCAR.bcarSettings.profile6.tailsDefault = { tailsDescription1: "None", tailsDescription2: "None" };
+                    Player.BCAR.bcarSettings.profile6.tailWaggingEnable = false;
+                    Player.BCAR.bcarSettings.profile6.tailWaggingStatus = "Disabled";
+
+                    Player.BCAR.bcarSettings.profile6.wingsDefault = { wingsDescription1: "None", wingsDescription2: "None" };
+                    Player.BCAR.bcarSettings.profile6.wingFlappingEnable = false;
+                    Player.BCAR.bcarSettings.profile6.wingFlappingStatus = "Disabled";
+                    Player.BCAR.bcarSettings.profile6Saved = false;
+                    PreferenceMessage = "Profile 6 was deleted.";
+                    bcarSettingsSave();
+                }
+            }
+
+		// Save Profile 7             [BUTTON]
+        if (MouseIn(500 + 250, getYPos(6) - 32, 200, 64)) {
+            Player.BCAR.bcarSettings.profile7Saved = true;
+            Player.BCAR.bcarSettings.profile7.earWigglingEnable = Player.BCAR.bcarSettings.earWigglingEnable;
+            Player.BCAR.bcarSettings.profile7.earWigglingStatus = Player.BCAR.bcarSettings.earWigglingStatus;
+            Player.BCAR.bcarSettings.profile7.earsDefault = copy_object(Player.BCAR.bcarSettings.earsDefault);
+
+            Player.BCAR.bcarSettings.profile7.tailWaggingEnable = Player.BCAR.bcarSettings.tailWaggingEnable;
+            Player.BCAR.bcarSettings.profile7.tailWaggingStatus = Player.BCAR.bcarSettings.tailWaggingStatus;
+            Player.BCAR.bcarSettings.profile7.tailsDefault = copy_object(Player.BCAR.bcarSettings.tailsDefault);
+
+            Player.BCAR.bcarSettings.profile7.wingFlappingEnable = Player.BCAR.bcarSettings.wingFlappingEnable;
+            Player.BCAR.bcarSettings.profile7.wingFlappingStatus = Player.BCAR.bcarSettings.wingFlappingStatus;
+            Player.BCAR.bcarSettings.profile7.wingsDefault = copy_object(Player.BCAR.bcarSettings.wingsDefault);
+            PreferenceMessage = "Profile 7 was saved.";
+            bcarSettingsSave();
+        }
+
+        // Load Profile 7             [BUTTON]
+        if (MouseIn(500 + 550, getYPos(6) - 32, 200, 64))
+            if (!Player.BCAR.bcarSettings.profile7Saved) {
+                PreferenceMessage = "Profile 7 not found.";
+            }
+            else {
+                const loadedprofile7 = Player.BCAR.bcarSettings.profile7;
+                Player.BCAR.bcarSettings.earWigglingEnable = loadedprofile7.earWigglingEnable;
+                Player.BCAR.bcarSettings.earWigglingStatus = loadedprofile7.earWigglingStatus;
+                Player.BCAR.bcarSettings.tailWaggingEnable = loadedprofile7.tailWaggingEnable;
+                Player.BCAR.bcarSettings.tailWaggingStatus = loadedprofile7.tailWaggingStatus;
+                Player.BCAR.bcarSettings.wingFlappingEnable = loadedprofile7.wingFlappingEnable;
+                Player.BCAR.bcarSettings.wingFlappingStatus = loadedprofile7.wingFlappingStatus;
+                Player.BCAR.bcarSettings.earsDefault = copy_object(loadedprofile7.earsDefault);
+                Player.BCAR.bcarSettings.tailsDefault = copy_object(loadedprofile7.tailsDefault);
+                Player.BCAR.bcarSettings.wingsDefault = copy_object(loadedprofile7.wingsDefault);
+
+                if (Player.BCAR.bcarSettings.earsDefault?.ears1) {
+                    const loadedEars1 = InventoryWear(Player, Player.BCAR.bcarSettings.earsDefault.ears1, "HairAccessory2", Player.BCAR.bcarSettings.earsDefault.earsColor1);
+                    if (loadedEars1) loadedEars1.Property = copy_object(Player.BCAR.bcarSettings.earsDefault.earsProperty1 ?? {});
+                } else {
+                    InventoryRemove(Player, "HairAccessory2");
+                }
+                if (Player.BCAR.bcarSettings.tailsDefault?.tails1) {
+                    const loadedTail1 = InventoryWear(Player, Player.BCAR.bcarSettings.tailsDefault.tails1, "TailStraps", Player.BCAR.bcarSettings.tailsDefault.tailsColor1);
+                    if (loadedTail1) loadedTail1.Property = copy_object(Player.BCAR.bcarSettings.tailsDefault.tailsProperty1 ?? {});
+                } else {
+                    InventoryRemove(Player, "TailStraps");
+                }
+                if (Player.BCAR.bcarSettings.wingsDefault?.wings1) {
+                    InventoryWear(Player, Player.BCAR.bcarSettings.wingsDefault.wings1, "Wings", Player.BCAR.bcarSettings.wingsDefault.wingsColor1);
+                } else {
+                    InventoryRemove(Player, "Wings");
+                }
+                PreferenceMessage = "Profile 7 was loaded.";
+                bcarSettingsSave();
+            }
+
+        // Delete Profile 7           [BUTTON]
+        if (MouseIn(500 + 750, getYPos(6) - 32, 200, 64))
+            if (!Player.BCAR.bcarSettings.profile7Saved) {
+                PreferenceMessage = "Profile 7 not found.";
+            }
+            else {
+                if (Player.BCAR.bcarSettings.profile7Saved) {
+                    Player.BCAR.bcarSettings.profile7.earsDefault = { earsDescription1: "None", earsDescription2: "None" };
+                    Player.BCAR.bcarSettings.profile7.earWigglingEnable = false;
+                    Player.BCAR.bcarSettings.profile7.earWigglingStatus = "Disabled";
+
+                    Player.BCAR.bcarSettings.profile7.tailsDefault = { tailsDescription1: "None", tailsDescription2: "None" };
+                    Player.BCAR.bcarSettings.profile7.tailWaggingEnable = false;
+                    Player.BCAR.bcarSettings.profile7.tailWaggingStatus = "Disabled";
+
+                    Player.BCAR.bcarSettings.profile7.wingsDefault = { wingsDescription1: "None", wingsDescription2: "None" };
+                    Player.BCAR.bcarSettings.profile7.wingFlappingEnable = false;
+                    Player.BCAR.bcarSettings.profile7.wingFlappingStatus = "Disabled";
+                    Player.BCAR.bcarSettings.profile7Saved = false;
+                    PreferenceMessage = "Profile 7 was deleted.";
+                    bcarSettingsSave();
+                }
+            }
+
+        // Save Profile 8             [BUTTON]
+        if (MouseIn(500 + 250, getYPos(7) - 32, 200, 64)) {
+            Player.BCAR.bcarSettings.profile8Saved = true;
+            Player.BCAR.bcarSettings.profile8.earWigglingEnable = Player.BCAR.bcarSettings.earWigglingEnable;
+            Player.BCAR.bcarSettings.profile8.earWigglingStatus = Player.BCAR.bcarSettings.earWigglingStatus;
+            Player.BCAR.bcarSettings.profile8.earsDefault = copy_object(Player.BCAR.bcarSettings.earsDefault);
+
+            Player.BCAR.bcarSettings.profile8.tailWaggingEnable = Player.BCAR.bcarSettings.tailWaggingEnable;
+            Player.BCAR.bcarSettings.profile8.tailWaggingStatus = Player.BCAR.bcarSettings.tailWaggingStatus;
+            Player.BCAR.bcarSettings.profile8.tailsDefault = copy_object(Player.BCAR.bcarSettings.tailsDefault);
+
+            Player.BCAR.bcarSettings.profile8.wingFlappingEnable = Player.BCAR.bcarSettings.wingFlappingEnable;
+            Player.BCAR.bcarSettings.profile8.wingFlappingStatus = Player.BCAR.bcarSettings.wingFlappingStatus;
+            Player.BCAR.bcarSettings.profile8.wingsDefault = copy_object(Player.BCAR.bcarSettings.wingsDefault);
+            PreferenceMessage = "Profile 8 was saved.";
+            bcarSettingsSave();
+        }
+
+        // Load Profile 8             [BUTTON]
+        if (MouseIn(500 + 550, getYPos(7) - 32, 200, 64))
+            if (!Player.BCAR.bcarSettings.profile8Saved) {
+                PreferenceMessage = "Profile 8 not found.";
+            }
+            else {
+                const loadedprofile8 = Player.BCAR.bcarSettings.profile8;
+                Player.BCAR.bcarSettings.earWigglingEnable = loadedprofile8.earWigglingEnable;
+                Player.BCAR.bcarSettings.earWigglingStatus = loadedprofile8.earWigglingStatus;
+                Player.BCAR.bcarSettings.tailWaggingEnable = loadedprofile8.tailWaggingEnable;
+                Player.BCAR.bcarSettings.tailWaggingStatus = loadedprofile8.tailWaggingStatus;
+                Player.BCAR.bcarSettings.wingFlappingEnable = loadedprofile8.wingFlappingEnable;
+                Player.BCAR.bcarSettings.wingFlappingStatus = loadedprofile8.wingFlappingStatus;
+                Player.BCAR.bcarSettings.earsDefault = copy_object(loadedprofile8.earsDefault);
+                Player.BCAR.bcarSettings.tailsDefault = copy_object(loadedprofile8.tailsDefault);
+                Player.BCAR.bcarSettings.wingsDefault = copy_object(loadedprofile8.wingsDefault);
+
+                if (Player.BCAR.bcarSettings.earsDefault?.ears1) {
+                    const loadedEars2 = InventoryWear(Player, Player.BCAR.bcarSettings.earsDefault.ears1, "HairAccessory2", Player.BCAR.bcarSettings.earsDefault.earsColor1);
+                    if (loadedEars2) loadedEars2.Property = copy_object(Player.BCAR.bcarSettings.earsDefault.earsProperty1 ?? {});
+                } else {
+                    InventoryRemove(Player, "HairAccessory2");
+                }
+                if (Player.BCAR.bcarSettings.tailsDefault?.tails1) {
+                    const loadedTail2 = InventoryWear(Player, Player.BCAR.bcarSettings.tailsDefault.tails1, "TailStraps", Player.BCAR.bcarSettings.tailsDefault.tailsColor1);
+                    if (loadedTail2) loadedTail2.Property = copy_object(Player.BCAR.bcarSettings.tailsDefault.tailsProperty1 ?? {});
+                } else {
+                    InventoryRemove(Player, "TailStraps");
+                }
+                if (Player.BCAR.bcarSettings.wingsDefault?.wings1) {
+                    InventoryWear(Player, Player.BCAR.bcarSettings.wingsDefault.wings1, "Wings", Player.BCAR.bcarSettings.wingsDefault.wingsColor1);
+                } else {
+                    InventoryRemove(Player, "Wings");
+                }
+                PreferenceMessage = "Profile 8 was loaded.";
+                bcarSettingsSave();
+            }
+
+        // Delete Profile 8           [BUTTON]
+        if (MouseIn(500 + 750, getYPos(7) - 32, 200, 64))
+            if (!Player.BCAR.bcarSettings.profile8Saved) {
+                PreferenceMessage = "Profile 8 not found.";
+            }
+            else {
+                if (Player.BCAR.bcarSettings.profile8Saved) {
+                    Player.BCAR.bcarSettings.profile8.earsDefault = { earsDescription1: "None", earsDescription2: "None" };
+                    Player.BCAR.bcarSettings.profile8.earWigglingEnable = false;
+                    Player.BCAR.bcarSettings.profile8.earWigglingStatus = "Disabled";
+
+                    Player.BCAR.bcarSettings.profile8.tailsDefault = { tailsDescription1: "None", tailsDescription2: "None" };
+                    Player.BCAR.bcarSettings.profile8.tailWaggingEnable = false;
+                    Player.BCAR.bcarSettings.profile8.tailWaggingStatus = "Disabled";
+
+                    Player.BCAR.bcarSettings.profile8.wingsDefault = { wingsDescription1: "None", wingsDescription2: "None" };
+                    Player.BCAR.bcarSettings.profile8.wingFlappingEnable = false;
+                    Player.BCAR.bcarSettings.profile8.wingFlappingStatus = "Disabled";
+                    Player.BCAR.bcarSettings.profile8Saved = false;
+                    PreferenceMessage = "Profile 8 was deleted.";
+                    bcarSettingsSave();
+                }
+            }
+
+        // Save Profile 9             [BUTTON]
+        if (MouseIn(500 + 250, getYPos(8) - 32, 200, 64)) {
+            Player.BCAR.bcarSettings.profile9Saved = true;
+            Player.BCAR.bcarSettings.profile9.earWigglingEnable = Player.BCAR.bcarSettings.earWigglingEnable;
+            Player.BCAR.bcarSettings.profile9.earWigglingStatus = Player.BCAR.bcarSettings.earWigglingStatus;
+            Player.BCAR.bcarSettings.profile9.earsDefault = copy_object(Player.BCAR.bcarSettings.earsDefault);
+
+            Player.BCAR.bcarSettings.profile9.tailWaggingEnable = Player.BCAR.bcarSettings.tailWaggingEnable;
+            Player.BCAR.bcarSettings.profile9.tailWaggingStatus = Player.BCAR.bcarSettings.tailWaggingStatus;
+            Player.BCAR.bcarSettings.profile9.tailsDefault = copy_object(Player.BCAR.bcarSettings.tailsDefault);
+
+            Player.BCAR.bcarSettings.profile9.wingFlappingEnable = Player.BCAR.bcarSettings.wingFlappingEnable;
+            Player.BCAR.bcarSettings.profile9.wingFlappingStatus = Player.BCAR.bcarSettings.wingFlappingStatus;
+            Player.BCAR.bcarSettings.profile9.wingsDefault = copy_object(Player.BCAR.bcarSettings.wingsDefault);
+            PreferenceMessage = "Profile 9 was saved.";
+            bcarSettingsSave();
+        }
+
+        // Load Profile 9             [BUTTON]
+        if (MouseIn(500 + 550, getYPos(8) - 32, 200, 64))
+            if (!Player.BCAR.bcarSettings.profile9Saved) {
+                PreferenceMessage = "Profile 9 not found.";
+            }
+            else {
+                const loadedprofile9 = Player.BCAR.bcarSettings.profile9;
+                Player.BCAR.bcarSettings.earWigglingEnable = loadedprofile9.earWigglingEnable;
+                Player.BCAR.bcarSettings.earWigglingStatus = loadedprofile9.earWigglingStatus;
+                Player.BCAR.bcarSettings.tailWaggingEnable = loadedprofile9.tailWaggingEnable;
+                Player.BCAR.bcarSettings.tailWaggingStatus = loadedprofile9.tailWaggingStatus;
+                Player.BCAR.bcarSettings.wingFlappingEnable = loadedprofile9.wingFlappingEnable;
+                Player.BCAR.bcarSettings.wingFlappingStatus = loadedprofile9.wingFlappingStatus;
+                Player.BCAR.bcarSettings.earsDefault = copy_object(loadedprofile9.earsDefault);
+                Player.BCAR.bcarSettings.tailsDefault = copy_object(loadedprofile9.tailsDefault);
+                Player.BCAR.bcarSettings.wingsDefault = copy_object(loadedprofile9.wingsDefault);
+
+                if (Player.BCAR.bcarSettings.earsDefault?.ears1) {
+                    const loadedEars3 = InventoryWear(Player, Player.BCAR.bcarSettings.earsDefault.ears1, "HairAccessory2", Player.BCAR.bcarSettings.earsDefault.earsColor1);
+                    if (loadedEars3) loadedEars3.Property = copy_object(Player.BCAR.bcarSettings.earsDefault.earsProperty1 ?? {});
+                } else {
+                    InventoryRemove(Player, "HairAccessory2");
+                }
+                if (Player.BCAR.bcarSettings.tailsDefault?.tails1) {
+                    const loadedTail3 = InventoryWear(Player, Player.BCAR.bcarSettings.tailsDefault.tails1, "TailStraps", Player.BCAR.bcarSettings.tailsDefault.tailsColor1);
+                    if (loadedTail3) loadedTail3.Property = copy_object(Player.BCAR.bcarSettings.tailsDefault.tailsProperty1 ?? {});
+                } else {
+                    InventoryRemove(Player, "TailStraps");
+                }
+                if (Player.BCAR.bcarSettings.wingsDefault?.wings1) {
+                    InventoryWear(Player, Player.BCAR.bcarSettings.wingsDefault.wings1, "Wings", Player.BCAR.bcarSettings.wingsDefault.wingsColor1);
+                } else {
+                    InventoryRemove(Player, "Wings");
+                }
+                PreferenceMessage = "Profile 9 was loaded.";
+                bcarSettingsSave();
+            }
+
+        // Delete Profile 9           [BUTTON]
+        if (MouseIn(500 + 750, getYPos(8) - 32, 200, 64))
+            if (!Player.BCAR.bcarSettings.profile9Saved) {
+                PreferenceMessage = "Profile 9 not found.";
+            }
+            else {
+                if (Player.BCAR.bcarSettings.profile9Saved) {
+                    Player.BCAR.bcarSettings.profile9.earsDefault = { earsDescription1: "None", earsDescription2: "None" };
+                    Player.BCAR.bcarSettings.profile9.earWigglingEnable = false;
+                    Player.BCAR.bcarSettings.profile9.earWigglingStatus = "Disabled";
+
+                    Player.BCAR.bcarSettings.profile9.tailsDefault = { tailsDescription1: "None", tailsDescription2: "None" };
+                    Player.BCAR.bcarSettings.profile9.tailWaggingEnable = false;
+                    Player.BCAR.bcarSettings.profile9.tailWaggingStatus = "Disabled";
+
+                    Player.BCAR.bcarSettings.profile9.wingsDefault = { wingsDescription1: "None", wingsDescription2: "None" };
+                    Player.BCAR.bcarSettings.profile9.wingFlappingEnable = false;
+                    Player.BCAR.bcarSettings.profile9.wingFlappingStatus = "Disabled";
+                    Player.BCAR.bcarSettings.profile9Saved = false;
+                    PreferenceMessage = "Profile 9 was deleted.";
+                    bcarSettingsSave();
+                }
+            }
     }
 
     w.PreferenceSubscreenBCARConfirmAbortLoad = function () { baseLoad(); }
@@ -4861,6 +5872,132 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
                 // })
                 Player.BCAR.bcarSettings.profile3Saved = false
                 PreferenceMessage = "Profile 3 has been deleted";
+            }
+			if (confirmationState.profile4) {
+                s.profile4.earsDefault = { earsDescription1: "None", earsDescription2: "None" };
+                s.profile4.earWigglingEnable = false;
+                s.profile4.earWigglingStatus = "Disabled";
+
+                s.profile4.tailsDefault = { tailsDescription1: "None", tailsDescription2: "None" };
+                s.profile4.tailWaggingEnable = false;
+                s.profile4.tailWaggingStatus = "Disabled";
+
+                s.profile4.wingsDefault = { wingsDescription1: "None", wingsDescription2: "None" };
+                s.profile4.wingFlappingEnable = false;
+                s.profile4.wingFlappingStatus = "Disabled";
+                // this can be made even shorter like this:
+                // ['ear', 'tail', 'wing'].forEach(pref => {
+                //   profile[`${pref}sDefault`] = {[`${pref}sDescription1`]: "None", [`${pref}sDescription2`]: "None"};
+                //   profile[`${pref}FlappingEnable`] = false;
+                //   profile[`${pref}FlappingStatus`]= "Disabled";
+                // })
+                Player.BCAR.bcarSettings.profile4Saved = false
+                PreferenceMessage = "Profile 4 has been deleted";
+            }
+			if (confirmationState.profile5) {
+                s.profile5.earsDefault = { earsDescription1: "None", earsDescription2: "None" };
+                s.profile5.earWigglingEnable = false;
+                s.profile5.earWigglingStatus = "Disabled";
+
+                s.profile5.tailsDefault = { tailsDescription1: "None", tailsDescription2: "None" };
+                s.profile5.tailWaggingEnable = false;
+                s.profile5.tailWaggingStatus = "Disabled";
+
+                s.profile5.wingsDefault = { wingsDescription1: "None", wingsDescription2: "None" };
+                s.profile5.wingFlappingEnable = false;
+                s.profile5.wingFlappingStatus = "Disabled";
+                // this can be made even shorter like this:
+                // ['ear', 'tail', 'wing'].forEach(pref => {
+                //   profile[`${pref}sDefault`] = {[`${pref}sDescription1`]: "None", [`${pref}sDescription2`]: "None"};
+                //   profile[`${pref}FlappingEnable`] = false;
+                //   profile[`${pref}FlappingStatus`]= "Disabled";
+                // })
+                Player.BCAR.bcarSettings.profile5Saved = false
+                PreferenceMessage = "Profile 5 has been deleted";
+            }
+			if (confirmationState.profile6) {
+                s.profile6.earsDefault = { earsDescription1: "None", earsDescription2: "None" };
+                s.profile6.earWigglingEnable = false;
+                s.profile6.earWigglingStatus = "Disabled";
+
+                s.profile6.tailsDefault = { tailsDescription1: "None", tailsDescription2: "None" };
+                s.profile6.tailWaggingEnable = false;
+                s.profile6.tailWaggingStatus = "Disabled";
+
+                s.profile6.wingsDefault = { wingsDescription1: "None", wingsDescription2: "None" };
+                s.profile6.wingFlappingEnable = false;
+                s.profile6.wingFlappingStatus = "Disabled";
+                // this can be made even shorter like this:
+                // ['ear', 'tail', 'wing'].forEach(pref => {
+                //   profile[`${pref}sDefault`] = {[`${pref}sDescription1`]: "None", [`${pref}sDescription2`]: "None"};
+                //   profile[`${pref}FlappingEnable`] = false;
+                //   profile[`${pref}FlappingStatus`]= "Disabled";
+                // })
+                Player.BCAR.bcarSettings.profile6Saved = false
+                PreferenceMessage = "Profile 6 has been deleted";
+            }
+			if (confirmationState.profile7) {
+                s.profile7.earsDefault = { earsDescription1: "None", earsDescription2: "None" };
+                s.profile7.earWigglingEnable = false;
+                s.profile7.earWigglingStatus = "Disabled";
+
+                s.profile7.tailsDefault = { tailsDescription1: "None", tailsDescription2: "None" };
+                s.profile7.tailWaggingEnable = false;
+                s.profile7.tailWaggingStatus = "Disabled";
+
+                s.profile7.wingsDefault = { wingsDescription1: "None", wingsDescription2: "None" };
+                s.profile7.wingFlappingEnable = false;
+                s.profile7.wingFlappingStatus = "Disabled";
+                // this can be made even shorter like this:
+                // ['ear', 'tail', 'wing'].forEach(pref => {
+                //   profile[`${pref}sDefault`] = {[`${pref}sDescription1`]: "None", [`${pref}sDescription2`]: "None"};
+                //   profile[`${pref}FlappingEnable`] = false;
+                //   profile[`${pref}FlappingStatus`]= "Disabled";
+                // })
+                Player.BCAR.bcarSettings.profile7Saved = false
+                PreferenceMessage = "Profile 7 has been deleted";
+            }
+			if (confirmationState.profile8) {
+                s.profile8.earsDefault = { earsDescription1: "None", earsDescription2: "None" };
+                s.profile8.earWigglingEnable = false;
+                s.profile8.earWigglingStatus = "Disabled";
+
+                s.profile8.tailsDefault = { tailsDescription1: "None", tailsDescription2: "None" };
+                s.profile8.tailWaggingEnable = false;
+                s.profile8.tailWaggingStatus = "Disabled";
+
+                s.profile8.wingsDefault = { wingsDescription1: "None", wingsDescription2: "None" };
+                s.profile8.wingFlappingEnable = false;
+                s.profile8.wingFlappingStatus = "Disabled";
+                // this can be made even shorter like this:
+                // ['ear', 'tail', 'wing'].forEach(pref => {
+                //   profile[`${pref}sDefault`] = {[`${pref}sDescription1`]: "None", [`${pref}sDescription2`]: "None"};
+                //   profile[`${pref}FlappingEnable`] = false;
+                //   profile[`${pref}FlappingStatus`]= "Disabled";
+                // })
+                Player.BCAR.bcarSettings.profile8Saved = false
+                PreferenceMessage = "Profile 8 has been deleted";
+            }
+			if (confirmationState.profile9) {
+                s.profile9.earsDefault = { earsDescription1: "None", earsDescription2: "None" };
+                s.profile9.earWigglingEnable = false;
+                s.profile9.earWigglingStatus = "Disabled";
+
+                s.profile9.tailsDefault = { tailsDescription1: "None", tailsDescription2: "None" };
+                s.profile9.tailWaggingEnable = false;
+                s.profile9.tailWaggingStatus = "Disabled";
+
+                s.profile9.wingsDefault = { wingsDescription1: "None", wingsDescription2: "None" };
+                s.profile9.wingFlappingEnable = false;
+                s.profile9.wingFlappingStatus = "Disabled";
+                // this can be made even shorter like this:
+                // ['ear', 'tail', 'wing'].forEach(pref => {
+                //   profile[`${pref}sDefault`] = {[`${pref}sDescription1`]: "None", [`${pref}sDescription2`]: "None"};
+                //   profile[`${pref}FlappingEnable`] = false;
+                //   profile[`${pref}FlappingStatus`]= "Disabled";
+                // })
+                Player.BCAR.bcarSettings.profile9Saved = false
+                PreferenceMessage = "Profile 9 has been deleted";
             }
             if (confirmationState.clearsettings) {
                 bcarSettingsRemove();
