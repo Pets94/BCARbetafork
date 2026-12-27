@@ -1,1 +1,1 @@
-https://raw.githubusercontent.com/Pets94/BCARbetafork/main/bcarBeta.user.js
+https://github.com/Pets94/BCARbetafork/raw/refs/heads/main/bcarBeta.user.js
