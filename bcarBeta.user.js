@@ -8,6 +8,7 @@
 // @match https://www.bondageprojects.elementfx.com/*
 // @match https://bondage-europe.com/*
 // @match https://www.bondage-europe.com/*
+// @match https://*.bondageeurope.com/R*/*
 // @match http://localhost:*/*
 // @run-at document-end
 // @grant none
