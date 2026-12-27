@@ -1,7 +1,3 @@
-// --- SAFETY INIT FIX ---
-window.CustomPrerequisiteFuncs ??= new Map();
-window.CustomImages ??= new Map();
-
 const BCAR_Version = '0.7.11';
 const BCAR_Version_FIX = '';
 
